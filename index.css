@@ -1,0 +1,929 @@
+.beauty-landing {
+    width: 100%;
+    height: 3694px;
+    position: relative;
+    background-color: #fff;
+    overflow: hidden;
+    text-align: left;
+    font-size: 22px;
+    color: #011c44;
+    font-family: Roboto;
+}
+
+.background {
+    position: absolute;
+    top: 689px;
+    left: -597px;
+    width: 2552.1px;
+    height: 2550.9px;
+    flex-shrink: 0;
+}
+
+.background-icon {
+    position: absolute;
+    top: 11px;
+    left: 0px;
+    width: 2552.1px;
+    height: 2539.9px;
+    object-fit: contain;
+}
+
+.background-child {
+    position: absolute;
+    top: 304px;
+    left: 1555px;
+    width: 87.4px;
+    height: 87.4px;
+    object-fit: contain;
+}
+
+.background-item {
+    position: absolute;
+    top: 0px;
+    left: 1909px;
+    width: 54.6px;
+    height: 54.6px;
+    object-fit: contain;
+}
+
+.background-inner {
+    position: absolute;
+    top: 237.45px;
+    left: 1910.11px;
+    width: 21px;
+    height: 21px;
+    object-fit: contain;
+}
+
+.section {
+    position: absolute;
+    top: -1198px;
+    left: -191px;
+    width: 2101px;
+    height: 1923px;
+    flex-shrink: 0;
+    text-align: left;
+    font-size: 18px;
+    color: #011c44;
+    font-family: Roboto;
+}
+
+.icon {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 2101px;
+    height: 1923px;
+    object-fit: cover;
+}
+
+.frame-parent {
+    position: absolute;
+    top: 1320.52px;
+    left: 397px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.parent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.div {
+    position: relative;
+}
+
+.beauty-zone {
+    margin: 0;
+    width: 529px;
+    position: relative;
+    font-size: 140px;
+    line-height: 114px;
+    text-transform: capitalize;
+    font-weight: 700;
+    font-family: Play;
+    color: #2b7fff;
+    display: inline-block;
+}
+
+.batton-2-parent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    color: #fff;
+}
+
+.batton-2 {
+    border-radius: 32px;
+    background-color: #2b7fff;
+    display: flex;
+    align-items: flex-start;
+    padding: 16px 32px;
+}
+
+.beauty-landing-div {
+    position: relative;
+    font-weight: 600;
+}
+
+.div2 {
+    width: 238px;
+    position: relative;
+    font-size: 12px;
+    line-height: 18px;
+    color: #4a4a4a;
+    text-align: center;
+    display: inline-block;
+}
+
+.div3 {
+    position: absolute;
+    top: 657px;
+    left: 100px;
+    width: 1240px;
+    height: 695px;
+    flex-shrink: 0;
+}
+
+.beauty-zone-parent {
+    position: absolute;
+    top: 40px;
+    left: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.beauty-landing-beauty-zone {
+    margin: 0;
+    width: 529px;
+    position: relative;
+    font-size: 64px;
+    font-weight: 700;
+    font-family: Play;
+    display: inline-block;
+}
+
+.beauty-zone2 {
+    color: #2b7fff;
+}
+
+.beauty-zone3 {
+    text-transform: capitalize;
+}
+
+.span {
+    color: #011c44;
+}
+
+.b-beauty-zone-container {
+    width: 709px;
+    position: relative;
+    line-height: 38px;
+    display: inline-block;
+}
+
+.beauty-zone4 {
+    text-transform: capitalize;
+    font-weight: 600;
+}
+
+.beauty-landing-icon {
+    position: absolute;
+    top: 0px;
+    left: 741px;
+    width: 499px;
+    height: 695px;
+    object-fit: cover;
+}
+
+.beauty-landing-section {
+    position: absolute;
+    top: 1528px;
+    left: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 64px;
+    color: #011c44;
+    font-family: Play;
+}
+
+.h1 {
+    margin: 0;
+    position: relative;
+    font-size: inherit;
+    font-weight: 700;
+    font-family: inherit;
+}
+
+.beauty-landing-span {
+    color: #000;
+}
+
+.frame-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 56px;
+    font-size: 18px;
+    color: #000;
+    font-family: Roboto;
+}
+
+.frame-wrapper {
+    height: 181px;
+    width: 316px;
+    position: relative;
+    box-shadow: 0px 4px 4px rgba(168, 198, 245, 0.38);
+    border-radius: 32px;
+    background-color: #fff;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.game-iconsmaterials-science-parent {
+    position: absolute;
+    top: 24px;
+    left: 32px;
+    height: 133px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.game-iconsmaterials-science {
+    width: 48px;
+    height: 48px;
+    position: relative;
+}
+
+.div5 {
+    width: 252px;
+    position: relative;
+    line-height: 24px;
+    display: inline-block;
+}
+
+.medicinecosmeticsbottletreatme-parent {
+    position: absolute;
+    top: 24px;
+    left: 32px;
+    height: 133px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.phcrown-light-parent {
+    position: absolute;
+    top: 24px;
+    left: 32px;
+    height: 133px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.section2 {
+    position: absolute;
+    top: 2001px;
+    left: 112px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 64px;
+    color: #011c44;
+    font-family: Play;
+}
+
+.group-parent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    font-size: 22px;
+    color: #fff;
+    font-family: Roboto;
+}
+
+.group-container {
+    width: 1216px;
+    height: 456px;
+    position: relative;
+}
+
+.group-child {
+    position: absolute;
+    top: 206px;
+    left: 0px;
+    width: 1216px;
+    height: 44px;
+}
+
+.group {
+    position: absolute;
+    top: 0px;
+    left: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.div8 {
+    height: 456px;
+    width: 344px;
+    position: relative;
+}
+
+.mask-group-icon {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    right: 0%;
+    bottom: 0%;
+    left: 0%;
+    max-width: 100%;
+    overflow: hidden;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.child {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0%;
+    right: -100%;
+    bottom: 0%;
+    left: 100%;
+    border-radius: 120px 4px 120px 4px;
+    background: linear-gradient(180.05deg, rgba(1, 28, 68, 0) 47.4%, rgba(1, 28, 68, 0.73) 82.66%, #011c44 99.06%);
+    transform: rotate(180deg);
+    transform-origin: 0 0;
+}
+
+.div9 {
+    position: absolute;
+    width: 44.19%;
+    top: 81.58%;
+    left: 33.43%;
+    line-height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.div14 {
+    width: 121px;
+    height: 11px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+}
+
+.ellipse-div {
+    height: 11px;
+    width: 11px;
+    position: relative;
+    border-radius: 50%;
+    background-color: #2b7fff;
+}
+
+.beauty-landing-child {
+    height: 11px;
+    width: 11px;
+    position: relative;
+    border-radius: 50%;
+    background-color: #747272;
+}
+
+.header {
+    position: absolute;
+    top: 0px;
+    left: 1px;
+    width: 1440px;
+    height: 106px;
+    flex-shrink: 0;
+    text-align: left;
+    font-size: 22px;
+    color: #2b7fff;
+    font-family: Play;
+}
+
+.header-child {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.25);
+    width: 1440px;
+    height: 106px;
+}
+
+.logo-parent {
+    position: absolute;
+    top: 32px;
+    left: 99px;
+    display: flex;
+    align-items: center;
+    gap: 240px;
+}
+
+.logo {
+    width: 74px;
+    position: relative;
+    line-height: 21px;
+    text-transform: capitalize;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.container {
+    margin: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 56px;
+    text-align: left;
+    font-size: 18px;
+    color: #011c44;
+    font-family: Roboto;
+}
+
+.b {
+    position: relative;
+    color: #2b7fff;
+}
+
+.a {
+    text-decoration: none;
+    position: relative;
+    color: inherit;
+}
+
+.telephone-receiver-icon-icons-parent {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.telephone-receiver-icon-icons {
+    height: 32px;
+    width: 32px;
+    position: relative;
+}
+
+.section3 {
+    position: absolute;
+    top: 2718px;
+    left: 176px;
+    width: 1059px;
+    height: 602px;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 64px;
+    color: #011c44;
+    font-family: Play;
+}
+
+.beauty-landing-parent {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 602px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+}
+
+.h12 {
+    margin: 0;
+    width: 432px;
+    height: 75px;
+    position: relative;
+    font-size: inherit;
+    font-weight: 700;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.txt {
+    width: 100%;
+}
+
+.parent2 {
+    height: 479.6px;
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    font-size: 22px;
+    color: #fff;
+    font-family: Roboto;
+}
+
+.icon2 {
+    height: 481px;
+    width: 605px;
+    position: relative;
+    border-radius: 32px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.div16 {
+    height: 482px;
+    width: 422px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.rectangle-div {
+    position: absolute;
+    top: 0.87px;
+    left: 0px;
+    border-radius: 32px;
+    background-color: #011c44;
+    width: 423px;
+    height: 481px;
+}
+
+.beauty-landing-background-icon {
+    position: absolute;
+    top: 0.87px;
+    left: 0px;
+    width: 423px;
+    height: 481px;
+}
+
+.parent3 {
+    position: absolute;
+    top: 48.87px;
+    left: 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.div17 {
+    width: 274px;
+    position: relative;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.parent4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: #747272;
+}
+
+.button {
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    background-color: transparent;
+    width: 310px;
+    height: 52px;
+    position: relative;
+}
+
+.div18 {
+    position: absolute;
+    height: 30.77%;
+    width: 78.81%;
+    top: 34.62%;
+    left: 10.6%;
+    font-size: 13px;
+    font-family: Roboto;
+    color: #fff;
+    text-align: left;
+    display: inline-block;
+}
+
+.instance-child {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 100%;
+    right: 0%;
+    bottom: -100%;
+    left: 0%;
+    border-radius: 32px;
+    border: 2px solid #747272;
+    box-sizing: border-box;
+}
+
+.batton-2-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.beauty-landing-batton-2 {
+    cursor: pointer;
+    border: none;
+    padding: 16px 32px;
+    background-color: #2b7fff;
+    border-radius: 32px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.div21 {
+    position: relative;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: Roboto;
+    color: #fff;
+    text-align: left;
+}
+
+.div22 {
+    width: 213px;
+    position: relative;
+    line-height: 18px;
+    display: inline-block;
+}
+
+.span6 {
+    text-decoration: underline;
+}
+
+.footer {
+    position: absolute;
+    top: 3416px;
+    left: 0px;
+    background-color: #011c44;
+    width: 1440px;
+    height: 278px;
+    overflow: hidden;
+    flex-shrink: 0;
+    text-align: left;
+    font-size: 18px;
+    color: #faf4ea;
+    font-family: Poppins;
+}
+
+.background-icon2 {
+    position: absolute;
+    top: -207px;
+    left: -278.52px;
+    width: 2027.5px;
+    height: 1040px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.logo-group {
+    position: absolute;
+    top: -2239px;
+    left: -1559px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    flex-shrink: 0;
+    font-size: 24px;
+    font-family: 'Gill Sans';
+}
+
+.beauty-landing-logo {
+    position: relative;
+    text-transform: uppercase;
+}
+
+.span7 {
+    font-weight: 600;
+}
+
+.div23 {
+    position: relative;
+    line-height: 22px;
+    font-family: Poppins;
+    color: #a18268;
+    font-size: 16px;
+}
+
+.span8 {
+    font-size: 14px;
+}
+
+.span9 {
+    font-size: 12px;
+}
+
+.parent5 {
+    position: absolute;
+    top: -2249px;
+    left: -1050px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.div25 {
+    width: 320px;
+    position: relative;
+    display: inline-block;
+}
+
+.beauty-landing-frame-parent {
+    position: absolute;
+    top: -2249px;
+    left: -604px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 22px;
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+.facebook-black-logo-icon-14713-parent {
+    display: flex;
+    align-items: flex-start;
+    gap: 41px;
+}
+
+.menu-text-parent {
+    position: absolute;
+    top: -2249px;
+    left: -1348px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.menu-text {
+    width: 152px;
+    height: 29px;
+    position: relative;
+}
+
+.menu-textnormal {
+    position: absolute;
+    width: 117.11%;
+    top: 0%;
+    left: 0%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.beauty-landing-menu-text {
+    width: 172px;
+    height: 32px;
+    position: relative;
+}
+
+.beauty-landing-menu-textnormal {
+    position: absolute;
+    width: 117.09%;
+    top: 0%;
+    left: 0%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.menu-text2 {
+    width: 95px;
+    height: 30px;
+    position: relative;
+}
+
+.menu-textnormal2 {
+    position: absolute;
+    width: 117.16%;
+    top: 0%;
+    left: 0%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.menu-text3 {
+    width: 95px;
+    height: 28px;
+    position: relative;
+}
+
+.logo-container {
+    position: absolute;
+    top: 56px;
+    left: 100px;
+    display: flex;
+    align-items: flex-start;
+    gap: 186px;
+    flex-shrink: 0;
+    font-size: 16px;
+    color: #fff;
+    font-family: Roboto;
+}
+
+.logo2 {
+    width: 83px;
+    position: relative;
+    font-size: 24px;
+    line-height: 21px;
+    text-transform: capitalize;
+    display: inline-block;
+    font-family: Play;
+    color: #2b7fff;
+    flex-shrink: 0;
+}
+
+.div27 {
+    width: 203px;
+    position: relative;
+    display: inline-block;
+}
+
+.parent7 {
+    width: 192px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.beautyzonegmailcom {
+    width: 203px;
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.telephone-receiver-icon-icons-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    flex-shrink: 0;
+}
+
+.beauty-landing-telephone-receiver-icon-icons {
+    height: 42px;
+    width: 42px;
+    position: relative;
+}
+
+.div34 {
+    width: 203px;
+    position: relative;
+    font-size: 13px;
+    color: #747272;
+    display: inline-block;
+}
+
+.pexels-photo-8101532-photoroom-icon {
+    position: absolute;
+    top: 126px;
+    left: 1193px;
+    width: 278px;
+    height: 213px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.beauty-landing-item {
+    position: absolute;
+    top: 1249px;
+    left: 70px;
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
